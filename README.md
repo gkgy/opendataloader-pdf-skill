@@ -15,6 +15,14 @@
 
 ---
 
+Output Formats
+Format	Use Case
+JSON	Structured data with bounding boxes, semantic types
+Markdown	Clean text for LLM context, RAG chunks
+HTML	Web display with styling
+Annotated PDF	Visual debugging — see detected structures (sample)
+Text	Plain text extraction
+
 ## 原始项目亮点
 
 | 特性 | 说明 |
