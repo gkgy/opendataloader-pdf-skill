@@ -1,0 +1,24 @@
+{
+  "name": "opendataloader-pdf-skill",
+  "version": "1.0.0",
+  "description": "WorkBuddy Skill for OpenDataLoader PDF - Local high-performance PDF to Markdown/JSON parser",
+  "homepage": "https://github.com/opendataloader-project/opendataloader-pdf",
+  "skill_homepage": "https://www.opendataloader.org/docs",
+  "license": "MIT",
+  "original_project": {
+    "name": "opendataloader-pdf",
+    "github": "https://github.com/opendataloader-project/opendataloader-pdf",
+    "license": "Apache-2.0",
+    "website": "https://opendataloader.org"
+  },
+  "keywords": [
+    "workbuddy",
+    "skill",
+    "pdf",
+    "parser",
+    "markdown",
+    "json",
+    "rag",
+    "opendataloader"
+  ]
+}
