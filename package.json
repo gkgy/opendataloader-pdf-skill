@@ -4,7 +4,7 @@
   "description": "WorkBuddy Skill for OpenDataLoader PDF - Local high-performance PDF to Markdown/JSON parser",
   "homepage": "https://github.com/opendataloader-project/opendataloader-pdf",
   "skill_homepage": "https://www.opendataloader.org/docs",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "original_project": {
     "name": "opendataloader-pdf",
     "github": "https://github.com/opendataloader-project/opendataloader-pdf",
